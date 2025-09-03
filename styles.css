@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Orbitron", sans-serif;
+}
+
+.background {
+    z-index: -1;
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+}
+
+.header {
+    padding: 25px;
+    position: fixed;
+    word-spacing: 300px;
+    margin-left: 100px;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover {
+    font-size: 20px;
+    color: red;
+    transition: 0.5s;
+}
+
+a:active {
+    opacity: 0.5;
+}
+
+.btn-1 {
+    padding: 7px;
+    border-radius: 15px;
+    border: none;
+    background-color: #ff0000;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+
+.btn-1:hover {
+
+    background-color: #ffffff;
+    color: #ff0000;
+}
+
+.btn-1:active {
+    opacity: 0.5;
+}
+
+.img-f1 {
+    padding: 200px;
+}
+
+h1 {
+    color: #ffffff;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #ffffff;
+    margin-left: 50px;
+}
+
+p {
+    color: #ffffff;
+    font-size: 15px;
+    margin: 30px 50px;
+}
+
+ol {
+    color: #ffffff;
+    margin-top: 30px;
+    margin-left: 60px;
+}
+
+ul {
+    color: #ffffff;
+    margin-top: 30px;
+    margin-left: 60px;
+}
+
+.menu {
+    display: inline-block;
+    position: relative;
+    margin-left: 850px;
+    word-spacing: 50px;
+    align-items: center;
+}
+
+.logop2 {
+    margin-left: 1600px;
+    width: 200px;
+
+
+
+}
+
+.title-tres {
+    color: #ffffff;
+    margin-left: 10px;
+    padding: 10px;
+}
+
+.link3 {
+    margin-left: 500px;
+    font-size: 30px;
+
+
+}
+
+.circuitos {
+    margin-left: 100px;
+    line-height: 25px;
+
+
+}
+
+.logop3 {
+    margin-left: 1600px;
+    width: 200px;
+
+}
+
+@media screen and (max-width:1200px) {
+
+    .header {
+        font-size: 15px;
+        word-spacing: 18px;
+        margin-left: 8px;
+    }
+
+    .background {
+        height: 100%;
+        width: 100%;
+        position: fixed;
+        display: flex;
+    }
+
+    p {
+        display: none;
+    }
+
+    h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 55px;
+        margin-top: 150px;
+    }
+
+    h2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 15px;
+        margin-top: 20px;
+        font-size: 23px;
+    }
+
+    .img-f1 {
+        display: initial;
+        position: relative;
+        padding: 10px;
+        height: 100px;
+        width: 300px;
+        margin-top: 180px;
+        margin-left: 50px
+    }
+
+    .btn-1 {
+        display: none;
+    }
+
+    .team {
+        margin-top: 20px;
+    }
+
+    .drivers {
+        margin-top: 15px;
+    }
+
+    .menu {
+        margin-left: 60px;
+        margin-top: 20px;
+        display: flex;
+        position: relative;
+        padding: 10px;
+    }
+
+    .circuit {
+        margin-left: 50px;
+    }
+
+    .logop2 {
+        display: none;
+    }
+
+    .logop3 {
+        display: none;
+    }
+
+    .title-tres {
+        position: relative;
+        display: flex;
+        margin-top: 0;
+        padding: 10px;
+    }
+
+    .h1circuit {
+        margin-top: 50px;
+        margin-left: 80px;
+    }
+
+    .circuitos {
+        margin-top: 30px;
+        margin-left: 50px;
+    }
+
+    .link3 {
+        margin-left: 150px;
+
+    }
+
+}
